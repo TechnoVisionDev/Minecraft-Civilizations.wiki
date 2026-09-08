@@ -4,7 +4,7 @@
 
 Install Civilizations, connect its database, configure worlds, and validate a server before players join.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Requirements and compatibility](#requirements-and-compatibility) · [1. Prepare a Minecraft server](#1-prepare-a-minecraft-server) · [2. Build or obtain the plugin JAR](#2-build-or-obtain-the-plugin-jar) · [3. Create the database](#3-create-the-database) · [4. Install and generate configuration](#4-install-and-generate-configuration) · [5. Configure storage, economy, and worlds](#5-configure-storage-economy-and-worlds) · [6. Set borders and the war schedule](#6-set-borders-and-the-war-schedule) · [7. Verify startup and admit players](#7-verify-startup-and-admit-players)
 
@@ -58,7 +58,7 @@ Both version commands should report Java 25 for their respective processes. Mave
 Install this artifact:
 
 ```text
-target/Civilizations-1.0.0.jar
+target/Civilizations-1.0.1.jar
 ```
 
 Do not install an `original-*.jar`, a source JAR, or a test JAR. The release JAR includes its database/runtime libraries; the server provides the Spigot API.
@@ -86,7 +86,7 @@ Privileges are limited to this dedicated schema. Schema creation/alteration priv
 ## 4. Install and generate configuration
 
 1. Stop the Minecraft server.
-2. Copy `Civilizations-1.0.0.jar` into `plugins/`, removing older Civilizations JARs from that directory.
+2. Copy `Civilizations-1.0.1.jar` into `plugins/`, removing older Civilizations JARs from that directory.
 3. Add any optional integration plugins you plan to use.
 4. Start once to generate `plugins/Civilizations/`, then stop before admitting players.
 5. Edit the generated configuration and catalogs.
@@ -177,9 +177,9 @@ Missing migrations are applied automatically. Do not import the packaged SQL fil
 /civ admin audit page=1 size=20
 ```
 
-`migrate` reports migration status; it does not manually execute a migration. Check for a healthy database, matching schema/checksums, no missing tables, and no invariant violations.
+`migrate` reports migration status; it does not manually execute a migration. For 1.0.1, the expected schema version is **8**. Check for a healthy database, matching schema/checksums, no missing tables, and no invariant violations. Existing servers should also review the [1.0.1 upgrade notes](Operations-Runbook#upgrading-to-101).
 
-Before opening the server, use a normal test player to check first-join placement, `/wild`, `/civ help`, `/civ items`, and `/civ inspect`. Test founding, access restrictions, and a plot purchase on a staging server. Test dimension travel with the required technologies unlocked. If using taxes, confirm the economy provider can debit an offline test account.
+Before opening the server, use a normal test player to check first-join placement, `/wild`, `/civ help`, `/civ items`, and `/civ inspect`. Test founding, access restrictions, and a plot purchase on a staging server. Test dimension travel with the required technologies unlocked and a crafted Nether Ember or End Sigil in inventory. Check `/civ items` → Other Items for their recipes and `/religion` for favor levels and Demeter's bread offering. If using taxes, confirm the economy provider can debit an offline test account.
 
 ---
 

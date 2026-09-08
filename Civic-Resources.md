@@ -4,7 +4,7 @@
 
 Turn vanilla materials into civic items and fund your civilization’s shared projects.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Five families, three tiers](#five-families-three-tiers) · [Crafting and refining](#crafting-and-refining) · [Depositing and reading the GUI](#depositing-and-reading-the-gui)
 
@@ -12,7 +12,7 @@ Turn vanilla materials into civic items and fund your civilization’s shared pr
 
 ## Five families, three tiers
 
-Open `/civ items` to browse the custom items and click an item to see its recipe. Civic names use the same colors on physical items and in menus: **Tier 1 green, Tier 2 cyan, Tier 3 purple**.
+Open `/civ items` to browse the custom items and click an item to see its recipe. The **Other Items** section contains Nether Ember, End Sigil, War Charter, and information on obtaining the tutorial book. Civic names use the same colors on physical items and in menus: **Tier 1 green, Tier 2 cyan, Tier 3 purple**.
 
 | Family / persistent key | Tier 1 — green | Tier 2 — cyan | Tier 3 — purple |
 | --- | --- | --- | --- |

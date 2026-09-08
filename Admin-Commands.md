@@ -4,7 +4,7 @@
 
 Diagnostics and repair commands for server operators. These permissions are separate from civilization leadership.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 Every administrator command requires `civilizations.admin`. The permission shown below is the additional permission required for a mutating or reload operation.
 

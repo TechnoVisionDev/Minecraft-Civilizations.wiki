@@ -4,7 +4,7 @@
 
 Your route from the wilderness to a home in a civilization.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [A practical starting route](#a-practical-starting-route) · [Three different balances](#three-different-balances) · [Join an existing civilization](#join-an-existing-civilization) · [Found a first settlement](#found-a-first-settlement) · [Before you log out](#before-you-log-out)
 

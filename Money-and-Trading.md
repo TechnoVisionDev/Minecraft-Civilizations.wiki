@@ -4,7 +4,7 @@
 
 Sell supported bundles, donate currency, and understand where plot payments go.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Selling resource bundles](#selling-resource-bundles) · [Civilization treasury](#civilization-treasury) · [If your server has currency disabled](#if-your-server-has-currency-disabled)
 

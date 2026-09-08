@@ -4,7 +4,7 @@
 
 Detailed procedures for deployment, monitoring, backups, restoration, payments, and campaign cleanup.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 <details>
 <summary>On this page</summary>
@@ -17,6 +17,7 @@ Detailed procedures for deployment, monitoring, backups, restoration, payments, 
 - [Monitoring](#monitoring)
 - [Backup policy](#backup-policy)
 - [Upgrade procedure](#upgrade-procedure)
+- [Upgrading to 1.0.1](#upgrading-to-101)
 - [Safe rollback](#safe-rollback)
 - [Incident: MySQL unavailable](#incident-mysql-unavailable)
 - [Incident: cache and database disagree](#incident-cache-and-database-disagree)
@@ -31,7 +32,7 @@ Detailed procedures for deployment, monitoring, backups, restoration, payments, 
 
 </details>
 
-This guide is for server owners and administrators operating Civilizations `1.0.0` on Minecraft Java Edition/Spigot `26.2`, Java `25`, and MySQL `8.x`.
+This guide is for server owners and administrators operating Civilizations `1.0.1` on Minecraft Java Edition/Spigot `26.2`, Java `25`, and MySQL `8.x`.
 
 ## Production assumptions
 
@@ -72,7 +73,7 @@ Do not place the database password on a public issue, in a paste, or in a startu
    ```
 
 2. Stop the Minecraft server cleanly and confirm the process has exited.
-3. Put `Civilizations-1.0.0.jar` in `plugins/`. Remove older Civilizations jars so only one copy can load.
+3. Put `Civilizations-1.0.1.jar` in `plugins/`. Remove older Civilizations jars so only one copy can load.
 4. On a first installation, start briefly to generate the data folder, then stop before opening the server to players.
 5. Edit `plugins/Civilizations/config.yml`:
    - set `server-id` to a stable identifier for this server;
@@ -237,6 +238,21 @@ Rules for migration files:
 - Never run the packaged migration SQL manually on a live database unless a release-specific recovery procedure explicitly calls for it.
 
 If startup reports that an applied migration checksum differs from the packaged migration, stop. The running database and jar do not belong to the same release lineage. Restore the matching jar or restore a known matched backup; do not overwrite the checksum.
+
+### Upgrading to 1.0.1
+
+The current build expects **schema version 8**. Startup applies any missing migrations in order:
+
+| Migration | Upgrade effect |
+| --- | --- |
+| V7 — deity favor | Adds `deity_favor` for personal, per-god levels. Existing worshippers begin at level 1; earlier sacrifices are not credited retroactively. Existing cooldowns stay in effect. |
+| V8 — three favor levels | Caps any previously earned level above 3 at level 3. Levels 1–3 and sacrifice cooldowns are preserved. |
+
+The bundled `religion.yml` is now **catalog version 2**. When upgrading a version 1 or older file with a `gods` section, startup backs it up as `religion.yml.pre-v2.bak` (or a numbered alternative if that name exists), changes Demeter's `WHEAT` offering to `BREAD`, and preserves other settings. A customized offering other than wheat stays unchanged. Files outside that upgrade path use the general catalog replacement behavior described in [Configuration](Configuration#reloads-and-catalog-upgrades).
+
+After readiness, verify schema version 8 and clean invariants. Inspect `/religion` for favor levels, current trial ranges, and the configured Demeter offering. Open `/civ items` → Other Items to verify Nether Ember, End Sigil, and War Charter recipe previews and the tutorial-book information. On staging, check that successful dimension travel consumes exactly one offering, failed or cancelled travel preserves it, and Overworld returns need none. Plain water should be drinkable without Alchemy.
+
+Leadership claims use a fixed seven-day offline threshold. The legacy `membership.inactivity-succession-enabled`, `inactivity-days`, and `succession-notice-hours` settings do not control `/civ claimleadership`. No automatic succession worker or extra notice period runs. When investigating a completed claim, inspect the `civilization.leadership_claimed` audit action alongside the current leader/member records.
 
 ## Safe rollback
 

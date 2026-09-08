@@ -4,7 +4,7 @@
 
 Claim connected land, choose how it is shared, and understand what protection covers.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Claims and expansion](#claims-and-expansion) · [Capital and civilization home](#capital-and-civilization-home) · [Plot types and everyday access](#plot-types-and-everyday-access) · [Reading a connected claim layout](#reading-a-connected-claim-layout)
 

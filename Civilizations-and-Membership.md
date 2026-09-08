@@ -4,7 +4,7 @@
 
 Join a community, found your own, and understand the rights and responsibilities of each role.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Founding a civilization](#founding-a-civilization) · [Joining and leaving](#joining-and-leaving) · [Leadership transfer and disbanding](#leadership-transfer-and-disbanding) · [Who can do what](#who-can-do-what) · [Established members and capacity](#established-members-and-capacity)
 
@@ -42,6 +42,10 @@ The default membership-change cooldown is **24 hours after departure**. Joining 
 
 Use `/civ transfer <player>` to make another current member the leader. The former leader becomes an advisor if a slot is available (or the recipient vacated one), otherwise a citizen.
 
+If the leader has been **offline for seven full days**, a current advisor can use **`/civ claimleadership`** to take over. A citizen can claim leadership only when the civilization has **no advisors at all**, including offline advisors. The first eligible claim that succeeds becomes leader. The former leader remains a citizen and keeps their property.
+
+An online leader cannot be replaced this way, and reconnecting resets the seven-day wait. Saved activity preserves the wait across restarts; current login/logout observations also count. Claims recheck leadership and the advisor roster before applying the change. Campaign membership locks still prevent leadership changes. This is a player-initiated command with a fixed seven-day rule, not an automatic transfer or an extra notice period.
+
 `/civ disband` previews and confirms archival of the civilization. It releases claims, ends membership/private rights, clears invitations, and cancels active research. Remaining treasury money is staged for payout to the former leader; it is not divided among citizens. Physical builds remain in the world, but the civilization’s protection ends. Campaign locks and unresolved-operation checks can prevent disbanding.
 
 ## Who can do what
@@ -55,6 +59,7 @@ Use `/civ transfer <player>` to make another current member the leader. The form
 | Start/cancel research; complete stockpile work orders | No | Yes | Yes |
 | Set the civilization home in its capital | No | Yes | Yes |
 | Appoint advisors, transfer leadership, disband | No | No | Yes |
+| Claim leadership after the leader is offline 7 days | Only if no advisors exist | Yes | Already leader |
 | Move the capital, withdraw treasury money, set weekly taxes | No | No | Yes |
 | Declare/cancel a campaign or offer/accept peace | No | No | Yes |
 

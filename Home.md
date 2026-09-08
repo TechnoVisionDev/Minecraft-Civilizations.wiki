@@ -8,7 +8,16 @@ Civilizations turns Minecraft Java survival into a shared journey of settlement,
 
 Already playing? Open the [command reference](Commands), [technology catalog](Technology-Catalog), or [player FAQ](FAQ).
 
-> This wiki covers **Civilizations 1.0.0** and its bundled defaults. A server owner can change many rules, costs, and timings. Read the in-game menus and confirmation previews for your server’s current values.
+> This wiki covers **Civilizations 1.0.1** and its bundled defaults. A server owner can change many rules, costs, and timings. Read the in-game menus and confirmation previews for your server’s current values.
+
+## Latest changes
+
+- **[Leadership claims](Civilizations-and-Membership#leadership-transfer-and-disbanding):** advisors can claim leadership after the leader has been offline seven full days; citizens qualify only if no advisors exist.
+- **[Divine favor](Religion):** successful sacrifices raise personal favor from level 1 to 3, improving acceptance odds. Demeter now accepts bread.
+- **[Dimension offerings](Travel#ritual-offerings-and-recipes):** Nether and End trips require a Nether Ember or End Sigil. Find their recipes alongside the War Charter in `/civ items` → **Other Items**.
+- **[Water-bottle compatibility](Research):** plain water can be drunk without Alchemy.
+
+Server owners: review the [1.0.1 upgrade notes](Operations-Runbook#upgrading-to-101) for schema and religion-catalog changes.
 
 ## Choose your next step
 
@@ -55,7 +64,7 @@ Personal currency, treasury money, civic materials, and Knowledge are separate b
 | `/civ tutorial` | Request a tutorial book, subject to its delivery cooldown |
 | `/civ list` | Find civilizations |
 | `/civ inspect` | Check the land under your feet and your access |
-| `/civ items` | Browse civic resources and their recipes |
+| `/civ items` | Browse civic resources, ritual offerings, and War Charter recipes |
 | `/civ tech` | Browse technology and research requirements |
 | `/civ taxes` | Check your private plots’ bills and due dates |
 | `/civ war status` | Check a campaign’s actual dates and permissions |
@@ -70,6 +79,6 @@ Start with [server setup](Server-Setup), then review [configuration](Configurati
 
 ## About this wiki
 
-These guides are based on the plugin README, bundled catalogs, and operations documentation for version 1.0.0. See [project scope](Glossary) for supported systems and features outside this version.
+These guides were checked against the plugin README, bundled catalogs, operations documentation, and source at [revision `341582d`](https://github.com/TechnoVisionDev/Minecraft-Civilizations/commit/341582d3e9c6b8d6cc5233fe68c6b56c9d4cf891), dated September 7, 2026, for version 1.0.1. See [project scope](Glossary) for supported systems and features outside this version.
 
 [Plugin source](https://github.com/TechnoVisionDev/Minecraft-Civilizations) · [Release history](https://github.com/TechnoVisionDev/Minecraft-Civilizations/blob/main/CHANGELOG.md)

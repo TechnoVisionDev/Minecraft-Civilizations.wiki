@@ -4,7 +4,7 @@
 
 Find command syntax, required roles, and the action each command performs.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [General and membership](#general-and-membership) · [Territory and plots](#territory-and-plots) · [Resources, research, religion, treasury, and war](#resources-research-religion-treasury-and-war)
 
@@ -34,6 +34,7 @@ Civilization gameplay is under `/civ`; standalone commands are `/wild`, `/nether
 | `/civ leave` | Leave the civilization, subject to membership and war locks. |
 | `/civ advisor <add \| remove> <player>` | Promote or demote an advisor; leader only. |
 | `/civ transfer <player>` | Transfer leadership to another member; leader only. |
+| `/civ claimleadership` | Claim leadership after the leader is offline seven full days; advisors qualify, citizens only if no advisors exist (including offline ones). First eligible successful claim wins; campaign locks apply. |
 | `/civ disband` | Preview and then confirm archival in a GUI; leader only. |
 
 ## Territory and plots
@@ -45,8 +46,8 @@ Civilization gameplay is under `/civ`; standalone commands are `/wild`, `/nether
 | `/civ setcapital` | Preview and confirm moving the capital to the current claim in a GUI; leader only. |
 | `/civ sethome` | Set the civilization home in the capital; leader/advisor. |
 | `/civ home` | Teleport to the home after the configured warm-up and cooldown when safe. |
-| `/civ teleport <overworld\|nether\|end>` | Return to the configured Overworld arrival, or find random safe Nether/End wilderness; Nether/End expedition technology is required. |
-| `/nether`, `/end` | Shortcuts for random safe travel below the Nether roof or onto an End island, including from within that dimension. |
+| `/civ teleport <overworld\|nether\|end>` | Return to the configured Overworld arrival, or find random safe Nether/End wilderness. Nether/End require the corresponding expedition technology and consume one Nether Ember/End Sigil per successful trip; Overworld returns need no offering. |
+| `/nether`, `/end` | Shortcuts for the same Nether/End travel, technology, and offering requirements, including trips within that dimension. View ritual recipes in `/civ items` → Other Items. |
 | `/civ plot type <civic \| common>` | Change a non-capital public plot's access type; leader/advisor. |
 | `/civ plot defaultprice <amount>` | Set the civilization's default public listing price; leader/advisor. |
 | `/civ plot list [price]` | List the current public claim for citizens; leader/advisor. |
@@ -71,10 +72,10 @@ Civilization gameplay is under `/civ`; standalone commands are `/wild`, `/nether
 | `/civ refine` | Open the civic-material refining/decompression interface. |
 | `/civ deposit <hand \| all>` | Permanently deposit authenticated civic materials into the shared stockpile. |
 | `/civ stockpile [history [page]]` | Open the stockpile GUI with all civic items, stack counts, and detailed hover totals; `history` shows the ledger. |
-| `/civ items` | Open the tiered custom-item browser; click an item to view its recipe. |
+| `/civ items` | Browse civic tiers and Other Items; click an item to view its recipe. |
 | `/civ workorders` or `/civ orders` | Compare each persistent order with the shared stockpile; leaders/advisors may click a ready order to spend its resources and earn Knowledge. |
-| `/religion [god]` | Open the Greek pantheon or choose a god directly; the GUI lists offerings, blessings, and cooldowns. |
-| `/sacrifice [god]` | Offer the entire held stack to the selected god. A correct stack must exceed a random roll of 1–32; rejection consumes it and calls down lightning. |
+| `/religion [god]` | Open the Greek pantheon or choose a god directly; the GUI lists favor levels, roll ranges, next upgrades, offerings, blessings, and cooldowns. |
+| `/sacrifice [god]` | Offer the entire held stack to the selected god. A correct stack must exceed a favor-based roll (initially 1–30, down to 1–20 at level 3). Success raises favor; rejection consumes it and calls down lightning. |
 | `/civ tech`, `/civ techtree`, `/civ research tree` | Open the technology tree and select active research. |
 | `/civ research start <technology>` | Start research; leader/advisor. |
 | `/civ research status` | Show occupied queues and completion times. |

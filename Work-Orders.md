@@ -4,7 +4,7 @@
 
 Supply the civilization’s orders to earn the Knowledge needed for research.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 `/civ workorders` displays one persistent civilization-wide order in each category: **Basic, Industrial, and Strategic**. Everyone can inspect what is needed. A leader/advisor clicks a ready order to spend its exact civic stockpile amount and earn Knowledge for the civilization.
 

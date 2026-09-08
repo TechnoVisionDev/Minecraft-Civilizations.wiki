@@ -4,7 +4,7 @@
 
 Check the recurring cost of your home and understand when ownership can be reclaimed.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 Each civilization starts at **0 currency units per privately owned plot per week**. Only the leader can change the rate:
 

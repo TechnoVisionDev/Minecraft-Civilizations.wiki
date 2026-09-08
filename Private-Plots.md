@@ -4,7 +4,7 @@
 
 Buy a chunk to call home, share access with trusted citizens, and manage a resale.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Government listing to citizen ownership](#government-listing-to-citizen-ownership) · [Selling, surrendering, and losing ownership](#selling-surrendering-and-losing-ownership) · [Trust, labels, and flags](#trust-labels-and-flags)
 

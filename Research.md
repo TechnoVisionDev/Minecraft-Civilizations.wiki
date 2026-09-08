@@ -4,7 +4,7 @@
 
 Unlock equipment, industry, transport, dimensions, and greater civilization capacity.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Starting and completing research](#starting-and-completing-research) · [Technology enforcement](#technology-enforcement) · [Choose a research direction](#choose-a-research-direction) · [Worked example: Civic Planning](#worked-example-civic-planning) · [Displayed civilization age](#displayed-civilization-age)
 
@@ -33,6 +33,10 @@ Cancellation is available during the first **5 minutes** by default and refunds 
 | `DISABLED` | Disable capability enforcement; research/civilization systems remain available |
 
 In strict mode, receiving locked equipment from another player does not unlock its use. Unaffiliated players have no civilization research. Technology is action-specific: for example, some recipes require two branches together. Powered rails require Mechanical Transport and Redstone Engineering; spectral arrows require Fletching and Nether Expedition; tipped arrows require Fletching and Advanced Alchemy.
+
+Plain water bottles can be drunk without Alchemy, including for hydration plugins. Other drinkable potions and water bottles with custom potion effects still require Alchemy; splash and lingering potions still require Advanced Alchemy.
+
+Nether and End trips also require a crafted **Nether Ember** or **End Sigil**, consumed only on successful travel. Expedition research unlocks access; it does not supply the offering. See [ritual recipes and travel rules](Travel#ritual-offerings-and-recipes).
 
 ## Choose a research direction
 

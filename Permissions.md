@@ -4,7 +4,7 @@
 
 Server permission nodes control access to commands; civilization roles govern normal leadership actions.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 | Node | Default | Purpose |
 | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 A practical checklist for taking a new civilization from its capital to a functioning settlement.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Establish your community](#establish-your-community) · [Claim a shared building area](#claim-a-shared-building-area) · [Offer homes with clear costs](#offer-homes-with-clear-costs) · [Coordinate supplies and research](#coordinate-supplies-and-research) · [Grow at a sustainable pace](#grow-at-a-sustainable-pace) · [Prepare for a campaign](#prepare-for-a-campaign) · [Hand over responsibility](#hand-over-responsibility)
 
@@ -59,7 +59,9 @@ A declaration locks membership. Check `/civ war status` for the actual window an
 
 ## Hand over responsibility
 
-Use `/civ transfer <player>` to transfer leadership to a current member before stepping down. Automatic succession for an inactive leader is not implemented. A leader cannot simply leave the civilization leaderless.
+Use `/civ transfer <player>` to transfer leadership to a current member before stepping down. A leader cannot simply leave the civilization leaderless.
+
+After a leader has been offline for **seven full days**, an advisor can take over with `/civ claimleadership`. Citizens can claim only if no advisors exist, even offline ones. The first eligible successful claim wins; the former leader becomes a citizen and keeps their property. Reconnecting resets the wait, and campaign locks block the change. Leadership does not transfer automatically; see the [full succession rules](Civilizations-and-Membership#leadership-transfer-and-disbanding).
 
 Disbanding releases protection and private rights, cancels research, and stages remaining treasury money for the former leader. Review the confirmation carefully; see [membership and disbanding](Civilizations-and-Membership#leadership-transfer-and-disbanding).
 

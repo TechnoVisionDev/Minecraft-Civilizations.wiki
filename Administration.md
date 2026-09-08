@@ -4,7 +4,7 @@
 
 Monitor readiness, maintain consistent backups, and investigate storage or payment incidents.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Readiness and database failures](#readiness-and-database-failures) · [Useful operator checks](#useful-operator-checks) · [Back up the whole game state](#back-up-the-whole-game-state) · [Upgrade and rollback](#upgrade-and-rollback) · [Interrupted payments and plot-tax incidents](#interrupted-payments-and-plot-tax-incidents) · [Ongoing checks](#ongoing-checks)
 
@@ -71,6 +71,8 @@ Keep backups outside the public repository and copy them to separate storage. Re
 6. Inspect customized catalogs after any automatic version upgrade and complete a gameplay smoke test before reopening.
 
 Migrations are **forward-only**. Never edit an already-applied migration or change `schema_history` to silence a checksum error. Returning to an older JAR may require restoring its matching database, plugin files, worlds, and economy data. Prefer restoring into a separate empty schema/environment while investigating a failed update.
+
+For **1.0.1**, the expected schema version is **8**. V7 adds persistent deity favor; V8 caps older favor levels above 3. Existing sacrifice cooldowns remain intact. The religion catalog upgrade changes Demeter's wheat offering to bread while retaining other customized settings and saving a backup. Follow the [1.0.1 upgrade checks](Operations-Runbook#upgrading-to-101).
 
 The detailed [operations runbook](Operations-Runbook) contains database provisioning, monitoring, restoration, cache recovery, economy reconciliation, and war-cleanup procedures.
 

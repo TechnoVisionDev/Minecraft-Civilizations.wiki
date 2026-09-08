@@ -4,7 +4,7 @@
 
 Build and test the plugin source, then prepare changes that preserve existing game state.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Local build](#local-build) · [Optional MySQL integration tests](#optional-mysql-integration-tests) · [Repository layout](#repository-layout) · [Git hygiene and contribution notes](#git-hygiene-and-contribution-notes)
 
@@ -14,7 +14,7 @@ Build and test the plugin source, then prepare changes that preserve existing ga
 mvn clean verify
 ```
 
-The result is `target/Civilizations-1.0.0.jar`. Java 25 and Maven are required. Spigot is a provided dependency; HikariCP, MySQL Connector/J, Gson, and the logging bridge are included through the shaded build. Do not copy those dependency JARs individually into the game server's plugins directory.
+The result is `target/Civilizations-1.0.1.jar`. Java 25 and Maven are required. Spigot is a provided dependency; HikariCP, MySQL Connector/J, Gson, and the logging bridge are included through the shaded build. Do not copy those dependency JARs individually into the game server's plugins directory.
 
 For a local package without tests:
 

@@ -4,7 +4,7 @@
 
 Diagnose installation, database, integration, and configuration problems.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 | Question or symptom | Explanation and next step |
 | --- | --- |

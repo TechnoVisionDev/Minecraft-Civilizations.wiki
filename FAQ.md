@@ -4,7 +4,7 @@
 
 Find out why a command, item, plot, or journey is not behaving as expected.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Common player questions](#common-player-questions) · [Commands, chat, and menus](#commands-chat-and-menus) · [Ask for help](#ask-for-help)
 
@@ -17,10 +17,13 @@ Start with `/civ inspect` for land access, `/civ info` for civilization state, a
 | `/nether` or `/end` is unknown or belongs to another plugin | Confirm the new Civilizations JAR loaded. For command collisions, try `/civilizations:nether` or `/civilizations:end` and review server aliases. |
 | Dimension travel says the world is unavailable | The configured world must exist, be loaded, and have the correct environment. Civilizations does not generate/load dimensions itself. |
 | Dimension travel says the return route is unsafe | Make the configured Overworld spawn/coordinate destination safe and keep it inside the border. |
+| I have expedition research but travel asks for an offering | Carry a genuine Nether Ember for `/nether` or End Sigil for `/end` in your inventory or offhand. One is consumed per successful trip, even within the same dimension or with a technology bypass. See [ritual recipes](Travel#ritual-offerings-and-recipes). |
+| Where are the Nether Ember and End Sigil recipes? | Open `/civ items` → Other Items and click the offering, or use the recipe book. `/nether recipe` and `/end recipe` are not supported in the latest build. |
 | Random travel cannot find a location | The border may be tiny, mostly ocean/void, heavily claimed, or unsafe. Retry; the failed attempt did not use a cooldown. Operators should review the border and terrain. |
 | First join moved me but `/wild` is still available | Intended: automatic first placement is free. The 12-hour timer begins only after a successful manual use. |
-| Can I use portals instead of research? | Physical Nether/End portals and gateways are suppressed. Use the command route with the required technology. |
+| Can I use portals instead of research? | Physical Nether/End portals and gateways are suppressed. Use the command route with the required expedition technology and ritual offering. |
 | I found/bought an iron tool but cannot use it | Under strict enforcement, your civilization must unlock the matching technology. Owning an item is not an unlock. |
+| Do I need Alchemy to drink water? | Plain water bottles are allowed without Alchemy. Other drinkable potions and water bottles with custom potion effects retain the Alchemy requirement. |
 | Villagers will not trade | Villager and wandering-trader commerce is deliberately disabled. |
 | I have materials but cannot found a civilization | Founding needs authenticated physical civic items, an eligible site, and clear membership/cooldown state. Use `/civ items`, not an anvil rename. |
 | I have materials but cannot claim/research/complete an order | These actions spend the shared stockpile. Deposit the correct family/tier, check Knowledge/prerequisites/capacity, and use an authorized role. |
@@ -32,7 +35,9 @@ Start with `/civ inspect` for land access, `/civ info` for civilization state, a
 | Work orders are not using the items in my hand | Ready orders consume shared stockpile balances and must be completed by a leader/advisor. |
 | Research did not instantly unlock at the displayed time | Completion is checked periodically, every 30 seconds by default, and requires healthy storage. |
 | My private plot became civic land | Possible causes include verified unpaid tax, surrender, or departure/removal. War does not transfer ownership. Inspect `/civ taxes` and ask an administrator to check the audit history. |
-| Why did 32 offerings fail? | Your stack must strictly exceed the 1–32 roll. A roll of 32 rejects 32 items; 33 correct items guarantee acceptance under the defaults. |
+| Why did 30 offerings fail? | At favor level 1, the roll is 1–30 and your correct stack must strictly exceed it. Guaranteed amounts are 31 at level 1, 26 at level 2, and 21 at level 3. Each success raises favor with that god by one level, up to 3. See [religion](Religion). |
+| Why does Demeter reject wheat? | Her default offering is now bread. Read the current offering in `/religion` before sacrificing. |
+| Our leader stopped playing. Can someone take over? | After seven full days offline, an advisor can use `/civ claimleadership`; a citizen can do so only if no advisors exist, including offline advisors. Reconnecting resets the wait, and campaign locks block changes. The former leader keeps their property as a citizen. |
 
 ## Commands, chat, and menus
 

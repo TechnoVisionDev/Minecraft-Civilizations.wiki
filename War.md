@@ -4,7 +4,7 @@
 
 Prepare for a scheduled border campaign and know exactly when fighting and looting are allowed.
 
-> This wiki documents Civilizations **1.0.0**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
+> This wiki documents Civilizations **1.0.1**. Numbers are bundled defaults; in-game menus and previews show your server’s current values.
 
 **On this page:** [Declaring a campaign](#declaring-a-campaign) · [Crafting a War Charter](#crafting-a-war-charter) · [What war permits](#what-war-permits) · [Ending a war and making peace](#ending-a-war-and-making-peace)
 
@@ -37,7 +37,7 @@ Membership is locked for participants when the campaign is declared. The combat 
 
 ## Crafting a War Charter
 
-Use this shaped crafting recipe. A renamed vanilla book is not a substitute for a crafted War Charter.
+View this shaped crafting recipe in `/civ items` → **Other Items** → **War Charter**. A renamed vanilla book is not a substitute for a crafted War Charter.
 
 **War Charter:** `P` = paper, `I` = iron ingot, `B` = writable book (book and quill).
 
